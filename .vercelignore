@@ -1,0 +1,9 @@
+.env
+.env.local
+.env.*.local
+.next
+node_modules
+*.log
+portfolio-showcase.mp4
+portfolio-beat.wav
+portfolio-showcase-silent.mp4
